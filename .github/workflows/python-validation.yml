@@ -1,0 +1,37 @@
+
+name: Python Security Automation CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate Python syntax
+        run: python -m compileall -q .
+
+      - name: Test vulnerability prioritization
+        if: ${{ hashFiles('vulnerability_prioritizer.py') != '' }}
+        run: python vulnerability_prioritizer.py
+
+      - name: Test failed login analyzer
+        if: ${{ hashFiles('failed_login_analyzer.py') != '' }}
+        run: python failed_login_analyzer.py
+
+      - name: Verify README
+        run: test -s README.md

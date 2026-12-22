@@ -2,6 +2,7 @@
 Python-based security automation tools for IOC analysis, phishing investigations, log analysis, and incident response.
 
 # SOC Automation
+[![Python Security CI](https://github.com/baaqee03-ops/SOC-Automation/actions/workflows/python-validation.yml/badge.svg?branch=main)](https://github.com/baaqee03-ops/SOC-Automation/actions/workflows/python-validation.yml)
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![Security](https://img.shields.io/badge/Cybersecurity-SOC-green)
@@ -55,4 +56,3 @@ baaqee03-ops
 
 Cybersecurity Engineer | CompTIA Security+ | USMC Veteran
 
-[![Python Security CI](https://github.com/baaqee03-ops/SOC-Automation/actions/workflows/python-validation.yml/badge.svg?branch=main)](https://github.com/baaqee03-ops/SOC-Automation/actions/workflows/python-validation.yml)

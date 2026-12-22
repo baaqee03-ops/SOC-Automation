@@ -54,3 +54,5 @@ Test using synthetic or anonymized data.
 baaqee03-ops
 
 Cybersecurity Engineer | CompTIA Security+ | USMC Veteran
+
+[![Python Security CI](https://github.com/baaqee03-ops/SOC-Automation/actions/workflows/python-validation.yml/badge.svg?branch=main)](https://github.com/baaqee03-ops/SOC-Automation/actions/workflows/python-validation.yml)
